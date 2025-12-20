@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Godot/projects/gravity-sim/out/build/x64-Debug/cmake_install.cmake",
+		"C:/Godot/projects/gravity-sim/out/build/x64-Debug/godot-cpp/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
